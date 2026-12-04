@@ -1,24 +1,43 @@
 {
     "name": "PPTX Editor",
     "directory": "pptx-editor",
-    "type" : "new",
     "category": "PPTX Viewers & Editors",
-    "hideOnDevice": true,
     "ftName": "pptx-editor",
+    "hideOnDevice": true,
     "samples": [
         {
             "url": "default",
             "name": "Default Functionalities",
-            "type" : "new",
+            "type": "new",
             "category": "PPTX Editor",
-            "description": "This example demonstrates how to view, present, navigate, and print PowerPoint presentations (PPTX) online using the PPTX editor.",
+            "description": "This example demonstrates how to view, navigate, present, print, and export PowerPoint presentations (PPTX) online using the PPTX Editor without requiring Microsoft PowerPoint or server-side rendering services.",
             "api": {
                 "PptxEditor": [
                     "documentPath"
+                ],
+                "Toolbar": [
+                    "toolbar"
+                ],
+                "ThumbnailView": [
+                    "thumbnailView"
+                ],
+                "Magnification": [
+                    "magnification"
+                ],
+                "Navigation": [
+                    "navigation"
                 ]
             },
-            "sourceFiles": [{ "displayName": "default.js", "path": "src/pptx-editor/default.js" },
-                            { "displayName": "default.html", "path": "src/pptx-editor/default.html" }],
+            "sourceFiles": [
+                {
+                    "displayName": "default.js",
+                    "path": "src/pptx-editor/default.js"
+                },
+                {
+                    "displayName": "default.html",
+                    "path": "src/pptx-editor/default.html"
+                }
+            ],
             "dataFiles": []
         }
     ]

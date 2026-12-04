@@ -88,7 +88,7 @@ var demoSection = ej.base.select('.sb-demo-section');
 var newYear= new Date().getFullYear();
 var copyRight= document.querySelector('.sb-footer-copyright');
 copyRight.innerHTML = "Copyright © 2001 - " + newYear + " Syncfusion<sup>®</sup> Inc.";
-ej.base.registerLicense('{SyncfusionJSLicensekey}');
+
 
 var matchedCurrency = {
     'en': 'USD',
@@ -1401,7 +1401,7 @@ function updateAllControlsButton() {
     var button = document.getElementById('sb-left-back');
     var controlTree = document.getElementById('controlTree');
     var controlSamples = document.getElementById('controlSamples');
-    var controlName = getCleanHash().split('/')[2] || 'pdfviewer';
+    var controlName = getCleanHash().split('/')[2] || 'pptx-editor';
     var isDocumentLibrarySample = documentLibraryControls.indexOf(controlName) !== -1;
     var isSampleListVisible = controlTree.style.display === 'none';
     var isVisible = isDocumentLibrarySample && isSampleListVisible;
@@ -1552,7 +1552,7 @@ function setPropertySectionHeight() {
 function routeDefault() {
     crossroads.addRoute('', function () {
         var defaultRoute = isDocumentLibraryWorkspace()
-            ? (defaultSamples['pdf'] || 'pdf/default.html')
+            ? (defaultSamples['pdf'] || 'pptx-editor/default.html')
             : 'pptx-editor/default.html';
         window.location.href = '#/' + selectedTheme + '/' + defaultRoute;
         isInitRedirected = true;
@@ -1561,7 +1561,7 @@ function routeDefault() {
         var hash = request.split('.html')[0].split('/');
         if (samplePath.indexOf(hash.slice(1).join('/')) === -1) {
             var fallbackRoute = isDocumentLibraryWorkspace()
-                ? (defaultSamples['pdf'] || defaultSamples[hash[1]] || 'pdf/default.html')
+                ? (defaultSamples['pdf'] || defaultSamples[hash[1]] || 'pptx-editor/default.html')
                 : (defaultSamples[hash[1]] || 'pptx-editor/default.html');
             location.hash = '#/' + hash[0] + '/' + fallbackRoute;
             isInitRedirected = true;
